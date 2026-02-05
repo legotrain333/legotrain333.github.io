@@ -657,6 +657,12 @@ section {
     color: var(--text-secondary);
 }
 
+.section-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.5rem;
+}
+
 /* About Section */
 .about {
     background: var(--bg-secondary);
@@ -1035,6 +1041,10 @@ section {
 /* Projects Section */
 .projects {
     background: var(--bg-secondary);
+}
+
+.projects.shows {
+    background: var(--bg-primary);
 }
 
 .project-filters {
